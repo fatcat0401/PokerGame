@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Kernel behaviour tests: card value objects and hand evaluation, including the golden parity
+       fixture generated from the frozen legacy evaluator. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="xunit.v3" />
+    <PackageReference Include="xunit.runner.visualstudio" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../../Src/Poker.Kernel/Poker.Kernel.csproj" />
+  </ItemGroup>
+
+  <!-- Parity fixtures are repository content, not test source: they are regenerated deliberately
+       and reviewed as data. -->
+  <ItemGroup>
+    <None Include="../../Content/Fixtures/Evaluator/*.csv"
+          Link="Fixtures/Evaluator/%(Filename)%(Extension)"
+          CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+</Project>

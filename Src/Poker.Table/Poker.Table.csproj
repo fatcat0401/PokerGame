@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Authoritative table state and legal-action generation. Build settings come from
+       Directory.Build.props. The Poker.Kernel reference is added by R3, when the first table
+       type actually needs a kernel primitive. -->
+
+</Project>

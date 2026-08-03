@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/Apps/">
+    <Project Path="Apps/Poker.Web/Poker.Web.csproj" />
+  </Folder>
+  <Folder Name="/Src/">
+    <Project Path="Src/Poker.Kernel/Poker.Kernel.csproj" />
+    <Project Path="Src/Poker.Table/Poker.Table.csproj" />
+  </Folder>
+  <Folder Name="/Tests/">
+    <Project Path="Tests/Poker.Architecture.Tests/Poker.Architecture.Tests.csproj" />
+    <Project Path="Tests/Poker.Kernel.Tests/Poker.Kernel.Tests.csproj" />
+    <Project Path="Tests/Poker.Table.Tests/Poker.Table.Tests.csproj" />
+  </Folder>
+</Solution>

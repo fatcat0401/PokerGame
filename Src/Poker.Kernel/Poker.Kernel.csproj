@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Shared kernel: stable poker primitives — card value objects and hand evaluation. Build
+       settings come from Directory.Build.props; the project references nothing by design. -->
+
+</Project>
